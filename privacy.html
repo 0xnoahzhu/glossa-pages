@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glossa — Privacy Policy</title>
+  <meta name="description" content="Glossa has no server and collects no personal data. Text goes straight to the AI provider you choose.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n.js"></script>
+</head>
+<body data-page="privacy">
+<main>
+  <header class="app">
+    <img src="icon.png" alt="">
+    <div>
+      <h1 data-i18n="nav.privacy">Privacy Policy</h1>
+      <p data-i18n="p.sub">Glossa for Mac, iPhone and iPad</p>
+    </div>
+  </header>
+
+  <nav class="links">
+    <a href="./" data-i18n="nav.support">Support</a>
+    <a href="https://github.com/0xnoahzhu/glossa-pages/issues" data-i18n="nav.contact">Contact</a>
+    <label class="lang-menu"><span data-i18n="nav.language">Language</span>
+      <select id="lang" aria-label="Language"></select>
+    </label>
+  </nav>
+
+  <section class="lang">
+    <h2 data-i18n="nav.privacy">Privacy Policy</h2>
+    <p class="updated" data-i18n="p.updated">Last updated: December 20, 2026</p>
+
+    <p data-i18n="p.intro">Glossa is a translator for Mac, iPhone and iPad. It works with AI providers that you choose
+      and connect with your own keys. This policy explains where your data goes.</p>
+
+    <h3 data-i18n="p.short.h">In short</h3>
+    <ul>
+      <li data-i18n="p.short.1">Glossa has no server. The developer does not collect, store or sell any of your
+        data.</li>
+      <li data-i18n="p.short.2">There are no accounts, no analytics, no advertising and no tracking.</li>
+      <li data-i18n="p.short.3">Text and images you ask Glossa to work on go straight from your device to the AI
+        provider you picked, under that provider's own privacy policy.</li>
+    </ul>
+
+    <h3 data-i18n="p.leaves.h">What leaves your device</h3>
+    <p data-i18n="p.ai"><strong>AI providers you connect.</strong> When you run an action (Translate, Explain,
+      Summarize, Rewrite or your own), Glossa sends the text, any image you attached and the action's prompt directly
+      to the provider and model you chose, such as Anthropic, OpenAI, Azure OpenAI, Google Gemini, OpenRouter,
+      DeepSeek, an Ollama server or another OpenAI-compatible server. The request is made from your device with your
+      key; the developer never sees it. Each provider handles it under its own terms and privacy policy.</p>
+    <p data-i18n="p.voice"><strong>Voices you connect.</strong> If you choose a cloud voice (ElevenLabs, OpenAI, Azure
+      AI Speech, Google Cloud or a custom service), the text you ask Glossa to read aloud is sent to it. The default,
+      System voices, runs on your device.</p>
+    <p data-i18n="p.icloud"><strong>iCloud.</strong> When you're signed in to iCloud, your history, favorites and
+      actions sync between your devices through your own private iCloud database (Apple CloudKit). Only you can read
+      it. API keys, providers, voices and other settings never sync.</p>
+    <p data-i18n="p.tips"><strong>Tips.</strong> Optional tips are in-app purchases handled by Apple. The developer
+      receives no payment details and doesn't link tips to you.</p>
+
+    <h3 data-i18n="p.stays.h">What stays on your device</h3>
+    <ul>
+      <li data-i18n="p.stays.1">API keys and provider settings are kept only on the device where you enter them, in
+        the app's private storage. They are never synced or sent anywhere except to the provider they belong
+        to.</li>
+      <li data-i18n="p.stays.2">Text in images is read on your device with Apple Vision, unless you choose a vision
+        model in Settings › Images; then the image goes to that model.</li>
+      <li data-i18n="p.stays.3">History is kept on your device, and in your iCloud when sync is on. You can delete it
+        at any time and choose how long it's kept in Settings › History.</li>
+    </ul>
+
+    <h3 data-i18n="p.perm.h">Permissions</h3>
+    <ul>
+      <li data-i18n="p.perm.1">Mac, Device Control and Data Access (Accessibility): used only to read the text you
+        select, so the toolbar can act on it, and to paste a result back when you choose Replace. Glossa never reads
+        password fields or apps you exclude.</li>
+      <li data-i18n="p.perm.2">Mac, Screen Recording: used only when you choose Capture Area, to take the part of the
+        screen you select.</li>
+      <li data-i18n="p.perm.3">iPhone and iPad, Camera: used only on the Scan tab, to read the text in front of
+        you.</li>
+      <li data-i18n="p.perm.4">Keyboard, Full Access: the Glossa keyboard types without it. Full Access only lets it
+        reach your AI provider to run actions. Glossa doesn't record what you type.</li>
+      <li data-i18n="p.perm.5">Safari extension: reads the text you select on a page only when you run Glossa on
+        it.</li>
+    </ul>
+
+    <h3 data-i18n="p.kids.h">Children</h3>
+    <p data-i18n="p.kids.p">Glossa collects no personal information from anyone, children included.</p>
+
+    <h3 data-i18n="p.changes.h">Changes</h3>
+    <p data-i18n="p.changes.p">If this policy changes, the new version will be posted on this page with a new "Last
+      updated" date.</p>
+
+    <h3 data-i18n="p.contact.h">Contact</h3>
+    <p data-i18n="p.contact.p">Questions about privacy? Open an issue at
+      <a href="https://github.com/0xnoahzhu/glossa-pages/issues">github.com/0xnoahzhu/glossa-pages/issues</a>.</p>
+  </section>
+
+  <footer>Glossa · <a href="./" data-i18n="nav.support">Support</a></footer>
+</main>
+</body>
+</html>

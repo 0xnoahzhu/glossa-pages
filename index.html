@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glossa — Support</title>
+  <meta name="description" content="Help and support for Glossa, the AI translator for Mac, iPhone and iPad.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n.js"></script>
+</head>
+<body data-page="support">
+<main>
+  <header class="app">
+    <img src="icon.png" alt="Glossa icon">
+    <div>
+      <h1>Glossa</h1>
+      <p data-i18n="tagline">Translate any text with the AI model you choose</p>
+    </div>
+  </header>
+
+  <nav class="links">
+    <a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+    <a href="https://github.com/0xnoahzhu/glossa-pages/issues" data-i18n="nav.contact">Contact</a>
+    <label class="lang-menu"><span data-i18n="nav.language">Language</span>
+      <select id="lang" aria-label="Language"></select>
+    </label>
+  </nav>
+
+  <section class="lang">
+    <h2 data-i18n="nav.support">Support</h2>
+    <p data-i18n="s.intro">Glossa translates, explains, summarizes and rewrites text anywhere on your Mac, iPhone and
+      iPad, using the AI provider you choose with your own key. It requires macOS 26 or iOS 26 or later.</p>
+
+    <h3 data-i18n="s.start.h">Getting started</h3>
+    <ul>
+      <li data-i18n="s.start.1">Open Glossa, go to Settings › Providers and add a provider (for example OpenAI,
+        Anthropic, Google Gemini, DeepSeek or OpenRouter) with your API key. Fetch its models and tap Test on one to
+        check it works.</li>
+      <li data-i18n="s.start.2">Mac: allow Glossa in System Settings › Privacy &amp; Security › Device Control and
+        Data Access. Then select text in any app and pick an action from the toolbar that appears.</li>
+      <li data-i18n="s.start.3">iPhone and iPad: type or paste text on the Translate tab, point the camera at text on
+        the Scan tab, or use Glossa from the Share sheet, the Glossa keyboard or Safari.</li>
+    </ul>
+
+    <h3 data-i18n="s.nomodel.h">Glossa says there's no model</h3>
+    <p data-i18n="s.nomodel.p">Add a provider and at least one model in Settings › Providers. Keys stay on the device
+      where you enter them and don't sync, so add them on each device you use.</p>
+
+    <h3 data-i18n="s.toolbar.h">The toolbar doesn't appear on my Mac</h3>
+    <p data-i18n="s.toolbar.p">Check that Glossa is allowed in Device Control and Data Access, and that the app you're
+      in isn't in Settings › Excluded Apps. After an update, macOS may ask you to allow Glossa again.</p>
+
+    <h3 data-i18n="s.keyboard.h">The keyboard can't translate</h3>
+    <p data-i18n="s.keyboard.p">Turn on Allow Full Access in Settings › General › Keyboard › Keyboards › Glossa. The
+      keyboard types without it, but it needs Full Access to reach your AI provider.</p>
+
+    <h3 data-i18n="s.sync.h">Does my history sync?</h3>
+    <p data-i18n="s.sync.p">Yes, through your own iCloud when you're signed in. History, favorites and actions sync;
+      keys and settings stay on each device.</p>
+
+    <h3 data-i18n="s.tips.h">Do tips unlock anything?</h3>
+    <p data-i18n="s.tips.p">No. Every feature is free. Each tip comes with a small surprise, and tips you've sent come
+      back on your other devices that use the same Apple Account.</p>
+
+    <h3 data-i18n="s.cost.h">How much does it cost to use?</h3>
+    <p data-i18n="s.cost.p">Glossa itself is free. Your AI provider bills you for what you use, under your own
+      account.</p>
+
+    <h3 data-i18n="s.help.h">Still need help?</h3>
+    <p data-i18n="s.help.p">Open an issue at
+      <a href="https://github.com/0xnoahzhu/glossa-pages/issues">github.com/0xnoahzhu/glossa-pages/issues</a>
+      and describe what you see, your device, its system version and your Glossa version (in Settings on iPhone and
+      iPad, and in Settings › General on Mac).</p>
+  </section>
+
+  <footer>Glossa · <a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
