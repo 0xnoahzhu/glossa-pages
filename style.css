@@ -46,6 +46,28 @@ header.app img { width: 72px; height: 72px; }
 header.app h1 { margin: 0; font-size: 32px; line-height: 1.15; letter-spacing: -0.01em; }
 header.app p { margin: 2px 0 0; color: var(--muted); }
 
+.downloads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.downloads a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: #5856d6;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.downloads a:hover { background: #4a48c4; text-decoration: none; }
+.downloads a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.downloads span { font-size: 14px; opacity: 0.85; }
+
 nav.links {
   display: flex;
   flex-wrap: wrap;
@@ -110,6 +132,7 @@ footer {
 }
 
 @media (max-width: 560px) {
+  .downloads { grid-template-columns: 1fr; }
   section.lang { padding: 22px 20px; }
 }
 
